@@ -1,0 +1,12 @@
+# Local source / working notes
+IESE Marketing Job Description.docx
+iese-video-inventory.json
+videos/
+
+# Unused source assets
+bottle_right.png
+layout.png
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
